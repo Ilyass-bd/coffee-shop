@@ -1,0 +1,14 @@
+node_modules/
+dist/
+bin/
+obj/
+.localdb/
+*.db
+*.log
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+appsettings.*.local.json
+.vs/
+.claude/

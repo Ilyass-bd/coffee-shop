@@ -1,0 +1,80 @@
+{
+  "brand": {
+    "name": "Abrar Coffee",
+    "logo": "/logo.svg",
+    "colors": {
+      "espresso": "#3b2218",
+      "roast": "#6b4330",
+      "salmon": "#f2ab8f",
+      "beige": "#f1e4d1",
+      "paper": "#fcf7f0",
+      "ink": "#2c1a12"
+    }
+  },
+  "texts": {
+    "headline": {
+      "fr": "Votre café prêt quand vous arrivez",
+      "en": "Your coffee ready when you arrive",
+      "ar": "قهوتك جاهزة عند وصولك"
+    },
+    "subline": {
+      "fr": "Commandez sur votre téléphone, retirez au comptoir et payez sur place.",
+      "en": "Order on your phone, pick up at the counter and pay there.",
+      "ar": "اطلب من هاتفك، واستلم طلبك من الكونتوار وادفع هناك."
+    }
+  },
+  "contact": {
+    "phone": "+212 5 00 00 00 00",
+    "email": "contact@example.com",
+    "address": {
+      "fr": "12 rue des Oliviers, quartier Abrar (adresse fictive)",
+      "en": "12 rue des Oliviers, Abrar district (sample address)",
+      "ar": "12 زنقة الزيتون، حي أبرار (عنوان وهمي)"
+    },
+    "mapUrl": ""
+  },
+  "hours": {
+    "open": "07:30",
+    "close": "21:30",
+    "timeZone": "Africa/Casablanca",
+    "prepMinutes": 10,
+    "slotMinutes": 15
+  },
+  "categories": [
+    { "id": "coffee", "name": { "fr": "Cafés", "en": "Coffee", "ar": "قهوة" } },
+    { "id": "tea", "name": { "fr": "Thés et jus", "en": "Tea and juice", "ar": "شاي وعصير" } },
+    { "id": "bakery", "name": { "fr": "À grignoter", "en": "Bites", "ar": "مأكولات خفيفة" } }
+  ],
+  "products": [
+    { "id": "espresso", "category": "coffee", "price": 12, "image": "espresso",
+      "name": { "fr": "Espresso", "en": "Espresso", "ar": "إسبريسو" },
+      "description": { "fr": "Court et corsé", "en": "Short and strong", "ar": "قصير ومركز" } },
+    { "id": "nss-nss", "category": "coffee", "price": 15, "image": "layered",
+      "name": { "fr": "Nss nss", "en": "Nss nss", "ar": "نص نص" },
+      "description": { "fr": "Moitié café, moitié lait", "en": "Half coffee, half milk", "ar": "نصف قهوة ونصف حليب" } },
+    { "id": "cappuccino", "category": "coffee", "price": 22, "image": "cappuccino",
+      "name": { "fr": "Cappuccino", "en": "Cappuccino", "ar": "كابتشينو" },
+      "description": { "fr": "Mousse de lait et cacao", "en": "Milk foam and cocoa", "ar": "رغوة الحليب والكاكاو" } },
+    { "id": "latte", "category": "coffee", "price": 24, "image": "latte",
+      "name": { "fr": "Latte", "en": "Latte", "ar": "لاتيه" },
+      "description": { "fr": "Doux et lacté", "en": "Smooth and milky", "ar": "ناعم بالحليب" } },
+    { "id": "iced-coffee", "category": "coffee", "price": 25, "image": "iced",
+      "name": { "fr": "Café glacé", "en": "Iced coffee", "ar": "قهوة مثلجة" },
+      "description": { "fr": "Espresso, lait froid, glaçons", "en": "Espresso, cold milk, ice", "ar": "إسبريسو وحليب بارد وثلج" } },
+    { "id": "mint-tea", "category": "tea", "price": 12, "image": "tea",
+      "name": { "fr": "Thé à la menthe", "en": "Mint tea", "ar": "أتاي بالنعناع" },
+      "description": { "fr": "Menthe fraîche", "en": "Fresh mint", "ar": "بالنعناع الطري" } },
+    { "id": "orange-juice", "category": "tea", "price": 18, "image": "juice",
+      "name": { "fr": "Jus d'orange", "en": "Orange juice", "ar": "عصير البرتقال" },
+      "description": { "fr": "Pressé à la demande", "en": "Squeezed to order", "ar": "معصور عند الطلب" } },
+    { "id": "msemen", "category": "bakery", "price": 8, "image": "msemen",
+      "name": { "fr": "Msemen au miel", "en": "Msemen with honey", "ar": "مسمن بالعسل" },
+      "description": { "fr": "Servi chaud", "en": "Served warm", "ar": "يقدم ساخناً" } },
+    { "id": "croissant", "category": "bakery", "price": 9, "image": "croissant",
+      "name": { "fr": "Croissant au beurre", "en": "Butter croissant", "ar": "كرواسون بالزبدة" },
+      "description": { "fr": "Cuit le matin", "en": "Baked in the morning", "ar": "مخبوز صباحاً" } },
+    { "id": "cake", "category": "bakery", "price": 20, "image": "cake",
+      "name": { "fr": "Gâteau au chocolat", "en": "Chocolate cake", "ar": "كيك الشوكولاتة" },
+      "description": { "fr": "La part", "en": "One slice", "ar": "قطعة واحدة" } }
+  ]
+}

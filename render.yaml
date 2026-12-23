@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: coffee-shop-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      # Secrets are typed in Render's dashboard, never written here.
+      - key: DATABASE_URL
+        sync: false
+      - key: AdminKey
+        sync: false
+      - key: AllowedOrigins
+        sync: false
