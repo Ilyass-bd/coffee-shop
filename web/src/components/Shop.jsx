@@ -42,7 +42,6 @@ export default function Shop() {
 
   return (
     <div className={count ? 'shop has-bar' : 'shop'}>
-      <p className="demo">{t('demo')}</p>
 
       <header className="hero">
         <div className="wrap">
@@ -119,7 +118,7 @@ export default function Shop() {
       </main>
 
       <footer>
-        <p>{brand.name}. {t('demo')}</p>
+        <p>{brand.name}</p>
         <a href="#admin">{t('staff')}</a>
       </footer>
 

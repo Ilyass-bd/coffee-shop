@@ -24,7 +24,6 @@ button { cursor: pointer; }
 .center { text-align: center; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
-.demo { background: var(--beige); color: var(--ink); font-size: .75rem; text-align: center; padding: 6px 12px; }
 
 .hero { background: var(--espresso); color: var(--paper); padding: 16px 0 40px; }
 .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 36px; }
@@ -129,7 +128,6 @@ input:not([type='checkbox']), select, textarea { display: block; width: 100%; ma
 }
 @media (min-width: 900px) {
   .hero-art { display: block; position: absolute; inset-inline-end: 0; bottom: -64px; width: 340px; height: 380px; padding: 40px 30px 20px; background: var(--roast); border-radius: 170px 170px 0 0; border: 6px solid var(--salmon); border-bottom: 0; }
-  .demo { font-size: .8rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

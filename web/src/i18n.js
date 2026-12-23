@@ -3,7 +3,6 @@ import { createContext, useContext } from 'react'
 export const languages = { fr: 'Français', en: 'English', ar: 'العربية' }
 
 const fr = {
-  demo: "Site de démonstration : ce n'est pas un vrai commerce. N'entrez pas de vraies informations.",
   openNow: 'Ouvert jusqu’à {time}', closedNow: 'Fermé. Réservez pour plus tard',
   language: 'Langue', orderNow: 'Commander maintenant', menu: 'La carte', currency: 'DH',
   add: 'Ajouter {name}', remove: 'Retirer un {name}', inCart: 'dans la commande',
@@ -34,7 +33,6 @@ const fr = {
 }
 
 const en = {
-  demo: 'Demo site: this is not a real business. Please do not enter real details.',
   openNow: 'Open until {time}', closedNow: 'Closed. Order for later',
   language: 'Language', orderNow: 'Order now', menu: 'Menu', currency: 'DH',
   add: 'Add {name}', remove: 'Remove one {name}', inCart: 'in your order',
@@ -65,7 +63,6 @@ const en = {
 }
 
 const ar = {
-  demo: 'موقع تجريبي، ليس محلاً حقيقياً. من فضلك لا تدخل معلوماتك الحقيقية.',
   openNow: 'مفتوح حتى {time}', closedNow: 'مغلق الآن. اطلب لوقت لاحق',
   language: 'اللغة', orderNow: 'اطلب الآن', menu: 'القائمة', currency: 'درهم',
   add: 'أضف {name}', remove: 'احذف واحداً من {name}', inCart: 'في الطلب',
