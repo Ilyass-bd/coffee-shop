@@ -12,3 +12,5 @@ appsettings.Development.json
 appsettings.*.local.json
 .vs/
 .claude/
+.wrangler/
+.dev.vars

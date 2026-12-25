@@ -70,16 +70,31 @@ With the database started, and the server stopped:
 dotnet test api.tests
 ```
 
-## Put it online for free
+## Put it online for free (Cloudflare)
 
-1. **Neon** (database): create a project and copy its connection string.
-2. **Render** (server): New, then Blueprint, and choose this repository. It reads `render.yaml`. Fill in:
-   - `DATABASE_URL`: the string from Neon.
-   - `AdminKey`: a long password you do not use anywhere else.
-   - `AllowedOrigins`: the site's address from step 3, without a `/` at the end.
-3. **Cloudflare Pages** (site): connect the repository with root directory `web`, build command `npm run build`, output directory `dist`, and the variable `VITE_API_URL` set to the Render address.
+The live demo, https://abrar-coffee.ilyass-bd.workers.dev, uses a second version of the server in `web/worker/`: a Cloudflare Worker with a D1 database, with the same order rules as `api/`. It does not sleep and needs no card. If you change a rule, change it in both.
 
-The free server sleeps after 15 minutes. Open the site a minute before a meeting.
+```powershell
+cd web; npm install; npm test
+```
+
+```powershell
+npx wrangler d1 create abrar-coffee
+```
+
+Copy the printed id into `web/wrangler.jsonc`, then:
+
+```powershell
+npx wrangler d1 execute abrar-coffee --remote --file=schema.sql
+```
+
+```powershell
+npm run deploy
+```
+
+```powershell
+npx wrangler secret put ADMIN_KEY
+```
 
 ## Credits
 

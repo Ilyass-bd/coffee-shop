@@ -1,0 +1,9 @@
+{
+  // One free Cloudflare Worker serves both the site (dist/) and the order API.
+  "name": "abrar-coffee",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "./dist", "run_worker_first": ["/api/*", "/health"] },
+  // The id of the online database, as printed by "wrangler d1 create".
+  "d1_databases": [{ "binding": "DB", "database_name": "abrar-coffee", "database_id": "439535ef-b361-4ef7-b949-44f046963040" }]
+}
