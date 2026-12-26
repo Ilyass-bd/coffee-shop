@@ -98,7 +98,7 @@ npx wrangler secret put ADMIN_KEY
 
 ## Credits
 
-Fonts: Freeman for French and English, Cairo for Arabic (SIL Open Font License). Drawings and logo made for this project.
+Fonts: Freeman for French and English, Cairo for Arabic (SIL Open Font License). Logo made for this project. Photos from Unsplash (Unsplash License).
 
 ## Phone checklist before a demo
 

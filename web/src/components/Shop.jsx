@@ -57,7 +57,7 @@ export default function Shop() {
           <a className="button primary" href="#menu" onClick={(e) => { e.preventDefault(); document.getElementById('menu').scrollIntoView() }}>
             {t('orderNow')}
           </a>
-          <div className="hero-art" aria-hidden="true"><Art name="cappuccino" /></div>
+          <div className="hero-art" aria-hidden="true"><Art name="/photos/cappuccino.webp" /></div>
         </div>
       </header>
       <div className="zellige" aria-hidden="true" />

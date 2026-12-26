@@ -127,7 +127,7 @@ input:not([type='checkbox']), select, textarea { display: block; width: 100%; ma
   .hero h1 { max-width: 12ch; }
 }
 @media (min-width: 900px) {
-  .hero-art { display: block; position: absolute; inset-inline-end: 0; bottom: -64px; width: 340px; height: 380px; padding: 40px 30px 20px; background: var(--roast); border-radius: 170px 170px 0 0; border: 6px solid var(--salmon); border-bottom: 0; }
+  .hero-art { display: block; position: absolute; inset-inline-end: 0; bottom: -64px; width: 340px; height: 380px; overflow: hidden; background: var(--roast); border-radius: 170px 170px 0 0; border: 6px solid var(--salmon); border-bottom: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
