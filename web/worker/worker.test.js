@@ -23,7 +23,7 @@ function env() {
   return { DB: { prepare }, ADMIN_KEY: 'test-only-key' }
 }
 
-// 13:00 in Morocco.
+// 12:00 in Morocco, on GMT since 20 September 2026.
 const noon = Date.parse('2026-12-23T12:00:00Z')
 const call = (e, method, path, body, key, now = noon) => handle(new Request(`http://test${path}`, {
   method, body: body && JSON.stringify(body), headers: key ? { 'X-Admin-Key': key } : {},
@@ -36,7 +36,7 @@ test('an order reaches the owner once, with the server price', async () => {
   const body = order({ lines: [{ productId: 'espresso', quantity: 2, unitPrice: 1 }] })
   const first = await (await call(e, 'POST', '/api/coffee/orders', body)).json()
   const again = await (await call(e, 'POST', '/api/coffee/orders', body)).json()
-  assert.deepEqual([first.total, first.pickupAt, again.code], [24, '2026-12-23T13:10:00', first.code])
+  assert.deepEqual([first.total, first.pickupAt, again.code], [24, '2026-12-23T12:10:00', first.code])
   const [saved, ...others] = await list(e)
   assert.deepEqual([saved.status, saved.phone, saved.lines[0].quantity, others.length], ['New', '0600000000', 2, 0])
   assert.equal((await call(e, 'PATCH', `/api/coffee/admin/orders/${saved.id}`, { status: 'Ready' }, 'test-only-key')).status, 204)
