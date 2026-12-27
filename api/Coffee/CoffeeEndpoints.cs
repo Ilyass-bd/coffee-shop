@@ -55,7 +55,7 @@ public static class CoffeeEndpoints
 
     private static object Receipt(Order o) => new { o.Code, o.Total, o.PickupAt };
 
-    private static string NewCode() => "AC-" + RandomNumberGenerator.GetString("23456789ABCDEFGHJKMNPQRSTUVWXYZ", 4);
+    private static string NewCode() => "QL-" + RandomNumberGenerator.GetString("23456789ABCDEFGHJKMNPQRSTUVWXYZ", 4);
 
     private static async Task<IResult> ListOrders(AppDbContext db) =>
         Results.Ok(await db.CoffeeOrders.AsNoTracking()

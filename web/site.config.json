@@ -1,6 +1,6 @@
 {
   "brand": {
-    "name": "Abrar Coffee",
+    "name": "Qahwa Lik",
     "logo": "/logo.svg",
     "colors": {
       "espresso": "#3b2218",
@@ -27,9 +27,9 @@
     "phone": "+212 701 146 769",
     "email": "ilyass4work@gmail.com",
     "address": {
-      "fr": "12 rue des Oliviers, quartier Abrar (adresse fictive)",
-      "en": "12 rue des Oliviers, Abrar district (sample address)",
-      "ar": "12 زنقة الزيتون، حي أبرار (عنوان وهمي)"
+      "fr": "12 rue des Oliviers, quartier Exemple (adresse fictive)",
+      "en": "12 rue des Oliviers, Example district (sample address)",
+      "ar": "12 زنقة الزيتون، حي المثال (عنوان وهمي)"
     },
     "mapUrl": ""
   },

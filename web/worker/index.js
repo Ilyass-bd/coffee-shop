@@ -8,7 +8,7 @@ const retention = 7 * 86_400_000
 const json = (body, status = 200) => Response.json(body, { status, headers: { 'Cache-Control': 'no-store' } })
 const sha256 = async (value) => new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(value)))
 const receipt = ({ code, total, pickupAt }) => ({ code, total, pickupAt })
-const newCode = () => 'AC-' + Array.from(crypto.getRandomValues(new Uint8Array(4)), (n) => '23456789ABCDEFGHJKMNPQRSTUVWXYZ'[n % 31]).join('')
+const newCode = () => 'QL-' + Array.from(crypto.getRandomValues(new Uint8Array(4)), (n) => '23456789ABCDEFGHJKMNPQRSTUVWXYZ'[n % 31]).join('')
 
 /** Compares hashes so the answer time does not reveal the password. */
 async function matches(given, expected) {

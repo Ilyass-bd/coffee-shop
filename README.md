@@ -1,4 +1,4 @@
-# Abrar Coffee
+# Qahwa Lik
 
 A demo coffee shop site: customers order on their phone, pick up at the counter and pay there. French, English and Arabic.
 
@@ -72,7 +72,7 @@ dotnet test api.tests
 
 ## Put it online for free (Cloudflare)
 
-The live demo, https://abrar-coffee.ilyass-bd.workers.dev, uses a second version of the server in `web/worker/`: a Cloudflare Worker with a D1 database, with the same order rules as `api/`. It does not sleep and needs no card. If you change a rule, change it in both.
+The live demo, https://qahwa-lik.ilyass-bd.workers.dev, uses a second version of the server in `web/worker/`: a Cloudflare Worker with a D1 database, with the same order rules as `api/`. It does not sleep and needs no card. If you change a rule, change it in both.
 
 ```powershell
 cd web; npm install; npm test
