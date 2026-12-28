@@ -6,6 +6,7 @@ import { pickupOptions } from '../time.js'
 import LangSwitch from './LangSwitch.jsx'
 import Art from './Art.jsx'
 import OrderSheet from './OrderSheet.jsx'
+import MadeBy from './MadeBy.jsx'
 
 const known = new Map(config.products.map((p) => [p.id, p]))
 
@@ -120,7 +121,7 @@ export default function Shop() {
       <footer>
         <p>{brand.name}</p>
         <a href="#admin">{t('staff')}</a>
-      </footer>
+      <MadeBy /></footer>
 
       {count > 0 && (
         <button type="button" className="cartbar" onClick={() => setSheetOpen(true)}>
