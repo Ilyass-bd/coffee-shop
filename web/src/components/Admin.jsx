@@ -52,6 +52,7 @@ export default function Admin() {
       setError(null)
     } catch (e) {
       if (e.status === 401) { signOut(); setError('wrongKey') }
+      else if (e.status === 429) { signOut(); setError('lockedOut') }
       else setError(e.status === 503 ? 'adminOff' : e.code === 'rate_limited' ? 'err_rate_limited' : 'err_network')
     }
   }, [key, signOut])

@@ -1,4 +1,5 @@
 // The server: a Cloudflare Worker with a D1 (SQLite) database. It answers /api/* and /health.
+import { guard } from './guard.js'
 import config from '../site.config.json' with { type: 'json' }
 import { buildOrder, statuses } from './rules.js'
 
@@ -68,4 +69,4 @@ export async function handle(request, env, now = Date.now()) {
   return json({ error: 'not_found' }, 404)
 }
 
-export default { fetch: (request, env) => handle(request, env) }
+export default { fetch: (request, env) => guard('coffee-shop', request, env, () => handle(request, env)) }
